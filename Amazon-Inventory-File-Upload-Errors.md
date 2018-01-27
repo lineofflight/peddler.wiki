@@ -1,5 +1,3 @@
-# Amazon Inventory File Upload Errors
-
 Code | Message 
 --- | ---
 5000 | The update for Sku 'SKU' was skipped because it is identical to the update in feed FEED_ID.
